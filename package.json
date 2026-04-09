@@ -1,0 +1,46 @@
+{
+  "name": "pi-mempalace",
+  "version": "1.0.0",
+  "description": "MemPalace integration for Pi coding agent — persistent AI memory with semantic search, knowledge graphs, and palace-based organization. 100% local, zero API calls.",
+  "author": "Ahmad",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ahmadmust/pi-mempalace.git"
+  },
+  "homepage": "https://github.com/ahmadmust/pi-mempalace#readme",
+  "bugs": {
+    "url": "https://github.com/ahmadmust/pi-mempalace/issues"
+  },
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-coding-agent",
+    "extension",
+    "memory",
+    "mempalace",
+    "ai-memory",
+    "knowledge-graph",
+    "semantic-search",
+    "chromadb"
+  ],
+  "files": [
+    "*.ts",
+    "skills/",
+    "README.md",
+    "LICENSE"
+  ],
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ],
+    "skills": [
+      "./skills"
+    ]
+  },
+  "peerDependencies": {
+    "@mariozechner/pi-coding-agent": "*",
+    "@sinclair/typebox": "*"
+  }
+}
