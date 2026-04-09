@@ -36,7 +36,7 @@ pip install mempalace
 **Install the Pi package:**
 
 ```bash
-pi install git:github.com/ahmadmust/pi-mempalace
+pi install git:github.com/ahmadaccino/pi-mempalace
 ```
 
 **Initialize your palace:**

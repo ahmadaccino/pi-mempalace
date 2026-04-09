@@ -7,11 +7,11 @@
   "type": "module",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ahmadmust/pi-mempalace.git"
+    "url": "git+https://github.com/ahmadaccino/pi-mempalace.git"
   },
-  "homepage": "https://github.com/ahmadmust/pi-mempalace#readme",
+  "homepage": "https://github.com/ahmadaccino/pi-mempalace#readme",
   "bugs": {
-    "url": "https://github.com/ahmadmust/pi-mempalace/issues"
+    "url": "https://github.com/ahmadaccino/pi-mempalace/issues"
   },
   "keywords": [
     "pi-package",

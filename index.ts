@@ -10,7 +10,7 @@
  *   mempalace init ~/your-project
  *
  * Install:
- *   pi install git:github.com/ahmadmust/pi-mempalace
+ *   pi install git:github.com/ahmadaccino/pi-mempalace
  */
 
 import type { ExtensionAPI } from "@mariozechner/pi-coding-agent";
